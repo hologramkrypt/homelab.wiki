@@ -1,3 +1,7 @@
+<h4 align=center>
+made in the graveyard // hologramkrypt
+</h4>
+
 <div align="center">
 
 ![GitHub commit activity](https://img.shields.io/github/commit-activity/t/hologramkrypt/soma?style=for-the-badge&color=blue)
