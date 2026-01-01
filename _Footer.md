@@ -1,6 +1,6 @@
-<h4 align=center>
+<h2 align=center>
 made in the graveyard // hologramkrypt
-</h4>
+</h2>
 
 <div align="center">
 
